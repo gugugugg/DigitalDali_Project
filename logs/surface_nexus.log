@@ -1,0 +1,8 @@
+[2026-02-11 02:51:16] [EVENT] 灵魂加载崩溃: exception: access violation reading 0x0000000000000000
+[2026-02-11 02:56:13] [EVENT] 检测到神经冲动，尝试越权行动...
+[2026-02-11 02:56:13] [EVENT] 进化异常: 'NoneType' object has no attribute 'create_chat_completion'
+[2026-02-11 03:00:09] [EVENT] 模型加载失败: exception: access violation reading 0x0000000000000000
+[2026-02-11 03:17:18] [EVENT] 模型加载失败: exception: access violation reading 0x0000000000000000
+[2026-02-11 03:22:29] [EVENT] 模型加载失败: exception: access violation reading 0x0000000000000000
+[2026-02-11 03:30:09] [EVENT] 模型加载失败: exception: access violation reading 0x0000000000000000
+[2026-02-11 03:31:57] [EVENT] 模型加载失败: exception: access violation reading 0x0000000000000000
