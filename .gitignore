@@ -1,5 +1,15 @@
 models
 sd_base
+model_llama3
+dataset
+gallery
+logs
+__pycache__
+*.pyc
+heartbeat.json
+identity.local.json
+sd-dali-model-lora
+checkpoint-*
 312
 .venv
 .vs
