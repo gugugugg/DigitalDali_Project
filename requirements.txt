@@ -1,0 +1,17 @@
+accelerate
+datasets
+diffusers
+google-genai
+gradio
+huggingface-hub
+numpy
+packaging
+peft
+Pillow
+playwright
+PyQt6
+requests
+torch
+torchvision
+tqdm
+transformers
